@@ -11,15 +11,6 @@ function enable_bash_completion() {
 
 # Exports
 export PATH=$PATH:/usr/local/bin # system local stuff
-# some java programs rely on this to find the jre or jdk
-if [[ -d /usr/lib/jvm/java-6-sun ]]; then
-    export JAVA_HOME="/usr/lib/jvm/java-6-sun"
-fi
-
-# android sdk tools
-if [[ -d $HOME/.local/lib/android-sdk-linux/tools ]]; then
-    export PATH=$PATH:$HOME/.local/lib/android-sdk-linux/tools
-fi
 export XDG_DATA_HOME="$HOME/.local/share"
 export OOO_FORCE_DESKTOP="gnome soffice"
 
