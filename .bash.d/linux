@@ -11,11 +11,6 @@ function enable_bash_completion() {
 
 # Exports
 export PATH=$PATH:/usr/local/bin # system local stuff
-# user local stuff
-if [[ -d $HOME/.local/bin ]]; then
-    export PATH=$HOME/.local/bin:$PATH
-fi
-
 # some java programs rely on this to find the jre or jdk
 if [[ -d /usr/lib/jvm/java-6-sun ]]; then
     export JAVA_HOME="/usr/lib/jvm/java-6-sun"
