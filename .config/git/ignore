@@ -27,3 +27,6 @@ Desktop.ini
 # svn
 /.svn/*
 */.svn/*
+
+# claude
+**/.claude/settings.local.json
