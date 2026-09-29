@@ -4,3 +4,6 @@ font-size = 17
 font-thicken = true
 theme = "Github Dark"
 macos-option-as-alt = "right"
+# Workaround for https://github.com/ghostty-org/ghostty/issues/10749
+keybind = super+v=paste_from_clipboard
+keybind = super+c=copy_to_clipboard
