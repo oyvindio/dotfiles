@@ -23,7 +23,6 @@
 	threads = 0
 [core]
 	autocrlf = input
-	excludesfile = ~/.gitignore_global
 [push]
 	default = upstream
         autoSetupRemote = true
