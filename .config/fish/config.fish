@@ -19,7 +19,7 @@ set -gx VISUAL $EDITOR
 set -gx ALTERNATE_EDITOR '' # this makes emacsclient start the emacs daemon
 
 fish_add_path ~/bin
-fish_add_path ~/.local/bin
+fish_add_path --global --move --path ~/.local/bin # add to front
 
 if test -f ~/.local.fish
     source ~/.local.fish
