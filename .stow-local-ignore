@@ -1,4 +1,5 @@
 .git
+.gitignore
 DefaultKeyBinding.dict
 README.mkdn
 U.S. International - Modified.keylayout
