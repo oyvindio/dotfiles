@@ -5,3 +5,6 @@ U.S. International - Modified.keylayout
 lint.sh
 setup-osx.sh
 .DS_Store
+\#.+#
+\.#.+
+.+~
