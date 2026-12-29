@@ -7,3 +7,6 @@ macos-option-as-alt = "right"
 # Workaround for https://github.com/ghostty-org/ghostty/issues/10749
 keybind = super+v=paste_from_clipboard
 keybind = super+c=copy_to_clipboard
+# "standard" tab navigation binds
+keybind = super+alt+arrow_left=previous_tab
+keybind = super+alt+arrow_right=next_tab
