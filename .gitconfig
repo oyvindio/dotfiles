@@ -12,7 +12,7 @@
 	co = checkout
 	df = diff
 	dc = diff --cached
-	lg = log --pretty=format:'%C(blue)%h%C(reset) %C(yellow)%G?%C(reset) -%C(magenta)%d%C(reset) %s %C(cyan)(%cr)%C(reset)' --abbrev-commit --date=relative --topo-order
+	lg = log --pretty=format:'%C(blue)%h%C(reset) -%C(magenta)%d%C(reset) %s %C(cyan)(%cr)%C(reset)' --abbrev-commit --date=relative --topo-order
 	who = shortlog -s --
 	unstage = reset HEAD
 	pr = pull --rebase
